@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MIRA – Medical Intelligence Robotic Automation</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav-wrapper">
+        <div class="logo">MIRA</div>
+        <nav class="nav">
+          <a href="#about">About</a>
+          <a href="#solutions">Solutions</a>
+          <a href="#benefits">Benefits</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Healthcare Automation Simplified</h1>
+          <p>
+            MIRA (Medical Intelligence Robotic Automation) helps hospitals
+            streamline administrative work, automate workflows, and improve
+            patient care using intelligent, rule-based digital automation.
+          </p>
+          <a href="#solutions" class="btn">Explore Solutions</a>
+        </div>
+        <div class="hero-graphic">
+          <div class="placeholder-box">MIRA UI Preview</div>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="section">
+      <div class="container">
+        <h2>What is MIRA?</h2>
+        <p>
+          MIRA is a lightweight medical automation platform designed to reduce
+          manual tasks and provide intelligent assistance for daily hospital
+          operations. Unlike complex medical systems, MIRA focuses on clarity,
+          ease of use, and speed — helping medical teams perform tasks such as
+          onboarding, billing assistance, document generation, appointment
+          routing, and preliminary data processing.
+        </p>
+      </div>
+    </section>
+    <section id="solutions" class="section bg-light">
+      <div class="container">
+        <h2>MIRA Solutions</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Workflow Automation</h3>
+            <p>
+              Automates repetitive tasks such as patient form handling, request
+              routing, and task notifications.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Smart Data Processing</h3>
+            <p>
+              Extracts and processes patient data with rule-based logic for
+              faster decision support.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Document Assistance</h3>
+            <p>
+              Generates formatted reports and summaries, reducing paperwork time
+              for medical staff.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Medical Staff Dashboard</h3>
+            <p>
+              Provides a unified interface for doctors and nurses to monitor
+              tasks and active cases.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="benefits" class="section">
+      <div class="container">
+        <h2>Why Hospitals Use MIRA</h2>
+        <ul class="benefits-list">
+          <li>Reduces manual load for doctors and administrative staff</li>
+          <li>Improves accuracy with rule-based automation</li>
+          <li>Faster patient onboarding and documentation</li>
+          <li>Clear, clean, and easy-to-learn interface</li>
+          <li>Minimal infrastructure — works with basic systems</li>
+        </ul>
+      </div>
+    </section>
+    <section id="contact" class="section bg-light">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>
+          If you want to know more about this prototype, feel free to reach out.
+        </p>
+
+        <form id="contactForm" class="form">
+          <label>
+            Your Name
+            <input type="text" id="name" required />
+          </label>
+
+          <label>
+            Email Address
+            <input type="email" id="email" required />
+          </label>
+
+          <label>
+            Message
+            <textarea id="message" rows="4"></textarea>
+          </label>
+
+          <button type="button" class="btn" id="sendBtn">Send Message</button>
+          <p id="status" class="status"></p>
+        </form>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="container">
+        <span id="year"></span> MIRA – Medical Intelligence Robotic Automation
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
